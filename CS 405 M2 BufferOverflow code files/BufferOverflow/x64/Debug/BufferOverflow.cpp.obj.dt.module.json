@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "BufferOverflow\\x64\\Debug\\BufferOverflow.obj",
+            "outputs": [
+                "BufferOverflow\\x64\\Debug\\BufferOverflow.cpp.obj.dt.module.json",
+                "BufferOverflow\\x64\\Debug\\BufferOverflow.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
